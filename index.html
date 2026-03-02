@@ -1,0 +1,464 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfoilo-Rushika</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css"
+    />
+  </head>
+  <body>
+    <canvas id="starTrail"></canvas>
+
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top transparent-nav">
+      <div class="container-fluid">
+        <div class="footer-brand">
+          <img src="assets/icons/logo2.png" alt="Rushika Logo" height="50" />
+        </div>
+
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-lg-auto text-center gap-lg-3">
+            <li class="nav-item">
+              <a class="nav-link active" href="#">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#about">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#about">Skills</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#projects">Projects</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#contact">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <section class="hero">
+      <div class="hero-content text-center">
+        <div class="orbit-wrapper">
+          <h1>Panchal Rushika Y.</h1>
+
+          <span class="orbit orbit-1"></span>
+          <span class="orbit orbit-2"></span>
+          <span class="orbit orbit-3"></span>
+        </div>
+
+        <p>Frontend Developer & Designer</p>
+
+        <div class="hero-buttons">
+          <a href="#projects" class="btn-outline">View Projects</a>
+          <a href="assets/Rushika-Resume.pdf" download class="btn-primary">
+            Download Resume
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="about-section" id="about">
+      <div class="container">
+        <div class="row align-items-center gy-5">
+          <div class="col-lg-6">
+            <h2 class="section-title reveal reveal-blur">About Me</h2>
+            <p class="about-text reveal reveal-left">
+              I’m a frontend developer passionate about building clean, modern,
+              and responsive user interfaces. I enjoy turning ideas into
+              interactive experiences using HTML, CSS, JavaScript, and React.
+              <br /><br />
+              I focus on writing readable, maintainable code and pairing it with
+              thoughtful design. I love experimenting with animations, layouts,
+              and color systems to create interfaces that feel smooth and
+              intuitive.
+              <br /><br />
+              Currently, I’m improving my skills by building real-world projects
+              and exploring modern frontend tools while aiming to grow into a
+              professional frontend developer.
+            </p>
+          </div>
+
+          <div class="col-lg-6">
+            <div class="skills-grid reveal reveal-right">
+              <div class="skill-bubble">
+                <i class="devicon-html5-plain colored"></i>
+                <span>HTML</span>
+              </div>
+
+              <div class="skill-bubble">
+                <i class="devicon-css3-plain colored"></i>
+                <span>CSS</span>
+              </div>
+
+              <div class="skill-bubble">
+                <i class="devicon-javascript-plain colored"></i>
+                <span>JavaScript</span>
+              </div>
+
+              <div class="skill-bubble">
+                <i class="devicon-react-original colored"></i>
+                <span>React</span>
+              </div>
+
+              <div class="skill-bubble">
+                <i class="devicon-bootstrap-plain colored"></i>
+                <span>Bootstrap</span>
+              </div>
+
+              <div class="skill-bubble">
+                <i class="devicon-github-original"></i>
+                <span>GitHub</span>
+              </div>
+
+              <div class="skill-bubble">
+                <i class="devicon-figma-plain colored"></i>
+                <span>UI Design</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="projects-section" id="projects">
+      <div class="container">
+        <h2 class="section-title">Projects</h2>
+
+        <div class="projects-grid">
+          <div class="project-card reveal reveal-bottom">
+            <img src="assets/project/project4.png" alt="Project One" />
+
+            <div class="project-content">
+              <h3>Beauty & Hair</h3>
+              <p>
+                An elegant salon website designed to simulate a real beauty
+                brand, focusing on layout clarity, visual appeal, and smooth
+                user experience.
+              </p>
+
+              <div class="project-tech">
+                <span>HTML5</span>
+                <span>CSS3</span>
+                <span>JavaScript</span>
+                <span>Bootstrap</span>
+                <span>Responsive Design</span>
+                <span>Vercel Deployment</span>
+              </div>
+
+              <div class="project-links">
+                <a
+                  href="https://beauty-hair-salon-8tc5ip8fs-rushika-panchal02s-projects.vercel.app/"
+                  target="_blank"
+                  >Live</a
+                >
+                <a
+                  href="https://github.com/rushika-panchal02/Beauty-hair-salon"
+                  target="_blank"
+                  >GitHub</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card reveal reveal-bottom">
+            <img src="assets/project/project6.png" alt="Project One" />
+
+            <div class="project-content">
+              <h3>Travel Blog</h3>
+              <p>
+                A responsive travel blog website built with modern web
+                technologies that showcases travel posts, photos, and
+                destination details.
+              </p>
+
+              <div class="project-tech">
+                <span>HTML5</span>
+                <span>CSS3</span>
+                <span>JavaScript</span>
+                <span>Bootstrap</span>
+                <span>JSON</span>
+                <span>Responsive Design</span>
+              </div>
+
+              <div class="project-links">
+                <a
+                  href="https://travel-blog-mp1r9q9vr-rushika-panchal02s-projects.vercel.app/"
+                  target="_blank"
+                  >Live</a
+                >
+                <a
+                  href="https://github.com/rushika-panchal02/travel-blog"
+                  target="_blank"
+                  >GitHub</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card reveal reveal-bottom">
+            <img src="assets/project/project3.png" alt="Project One" />
+
+            <div class="project-content">
+              <h3>To-Do List</h3>
+              <p>
+                A sleek to-do list interface that displays tasks with
+                edit/delete options, emphasizing clarity and responsive layout.
+              </p>
+
+              <div class="project-tech">
+                <span>CSS3</span>
+                <span>JavaScript</span>
+                <span>React</span>
+                <span>Hooks</span>
+                <span>vercel</span>
+              </div>
+
+              <div class="project-links">
+                <a
+                  href="https://to-do-list-pb1y4y2wu-rushika-panchal02s-projects.vercel.app/"
+                  target="_blank"
+                  >Live</a
+                >
+                <a
+                  href="https://github.com/rushika-panchal02/To-do-list"
+                  target="_blank"
+                  >GitHub</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card reveal reveal-bottom">
+            <img src="assets/project/project5.png" alt="Project One" />
+
+            <div class="project-content">
+              <h3>Simple Weather app</h3>
+              <p>
+                A React-based weather app that shows live weather updates with a
+                simple and user-friendly design.
+              </p>
+
+              <div class="project-tech">
+                <span>React</span>
+                <span>JavaScript</span>
+                <span>CSS3</span>
+                <span>Weather API</span>
+              </div>
+
+              <div class="project-links">
+                <a
+                  href="https://weather-l1mracczc-rushika-panchal02s-projects.vercel.app/"
+                  target="_blank"
+                  >Live</a
+                >
+                <a
+                  href="https://github.com/rushika-panchal02/weather-app"
+                  target="_blank"
+                  >GitHub</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card reveal reveal-bottom">
+            <img src="assets/project/project2.png" alt="Project One" />
+
+            <div class="project-content">
+              <h3>Cafe</h3>
+              <p>
+                A static café website concept showcasing a modern coffee shop’s
+                online presence with clean layout and strong visual branding.
+              </p>
+
+              <div class="project-tech">
+                <span>HTML5</span>
+                <span>CSS3</span>
+                <span>JavaScript</span>
+                <span>FrontEnd</span>
+              </div>
+
+              <div class="project-links">
+                <a
+                  href="https://cafe-ktu0i93nk-rushika-panchal02s-projects.vercel.app/"
+                  target="_blank"
+                  >Live</a
+                >
+                <a
+                  href="https://github.com/rushika-panchal02/Cafe"
+                  target="_blank"
+                  >GitHub</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card reveal reveal-bottom">
+            <img src="assets/project/project7.png" alt="Project One" />
+
+            <div class="project-content">
+              <h3>Login & Signup</h3>
+              <p>
+                A responsive login and signup interface built with HTML, CSS,
+                and JavaScript, featuring client-side validation and smooth UI
+                transitions.
+              </p>
+
+              <div class="project-tech">
+                <span>HTML5</span>
+                <span>CSS3</span>
+                <span>JavaScript</span>
+              </div>
+
+              <div class="project-links">
+                <a
+                  href="https://login-signup-pxebn4wc0-rushika-panchal02s-projects.vercel.app"
+                  target="_blank"
+                  >Live</a
+                >
+                <a
+                  href="https://github.com/rushika-panchal02/login-signup"
+                  target="_blank"
+                  >GitHub</a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="more-project">
+          <a href="#" class="btn-primary" id="loadMoreBtn">More</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+      <div class="container">
+        <h2 class="section-title reveal reveal-blur">Contact Me</h2>
+
+        <div class="contact-wrapper">
+          <div class="contact-info reveal reveal-left">
+            <h3>Open to Opportunities</h3>
+            <p>
+              I am actively seeking entry-level or internship opportunities as a
+              developer. If you’re looking for a passionate and dedicated
+              candidate, I’d love to connect.
+            </p>
+
+            <div class="contact-details">
+              <p>Phone No.: 9737685744</p>
+              <p>
+                Email:
+                <a href="mailto:rushikapanchal2002@gmail.com">
+                  rushikapanchal2002@gmail.com
+                </a>
+              </p>
+              <p>
+                Github:
+                <a href="https://github.com/rushika-panchal02" target="_blank"
+                  >github.com/rushika-panchal02
+                </a>
+              </p>
+              <p>Location: Ahmedabad, Gujarat, India</p>
+            </div>
+          </div>
+
+          <form
+            id="contactForm"
+            action="https://formspree.io/f/mzdakjbj"
+            method="POST"
+            class="contact-form reveal reveal-zoom"
+          >
+            <div class="input-group">
+              <input type="text" name="name" placeholder="Your Name" required />
+            </div>
+
+            <div class="input-group">
+              <input
+                type="email"
+                name="email"
+                placeholder="Your Email"
+                required
+              />
+            </div>
+
+            <div class="input-group">
+              <textarea
+                name="message"
+                placeholder="Your Message"
+                rows="5"
+                required
+              ></textarea>
+            </div>
+
+            <button type="submit">Contact Me</button>
+            <p id="formMessage" class="form-message"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-brand">
+            <img src="assets/icons/logo1.png" alt="Rushika Logo" height="120" />
+          </div>
+
+          <div class="footer-links">
+            <a href="#">Home</a>
+            <a href="#about">About</a>
+            <a href="#about">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+          </div>
+
+          <div class="footer-social">
+            <a href="https://github.com/rushika-panchal02" target="_blank">
+              <i class="devicon-github-original"></i>
+            </a>
+
+            <a
+              href="https://www.linkedin.com/in/rushika-panchal-13a428266"
+              target="_blank"
+            >
+              <i class="devicon-linkedin-plain colored"></i>
+            </a>
+
+            <a href="mailto:rushikapanchal2002@gmail.com">
+              <i class="bi bi-envelope"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>© 2026 Panchal Rushika Y. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="main.js"></script>
+  </body>
+</html>
